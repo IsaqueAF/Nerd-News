@@ -1,0 +1,65 @@
+ Relatório de Problemas Site “Notícias Nada a Ver”
+
+1. Visão Geral
+
+O site foi construído propositalmente com um estilo caótico e sem coerência. Apesar de cumprir a proposta humorística, ele apresenta diversos problemas estruturais, visuais e de usabilidade.
+
+
+
+2. Problemas de Design
+
+Excesso de estímulos visuais
+
+* Uso de gradiente muito forte (rosa, azul, amarelo)
+* Falta de harmonia entre cores
+* Fonte "Comic Sans" reduz a credibilidade
+
+Falta de consistência
+
+* Elementos não seguem padrão visual
+* Bordas tracejadas exageradas
+* Layout propositalmente desorganizado
+
+---
+
+ 3. Problemas de Usabilidade
+
+Navegação inexistente
+
+* Não há menu
+* Não existe categorização de notícias
+* Usuário não consegue filtrar ou buscar conteúdo
+
+Experiência do usuário
+
+* Pode causar confusão
+* Não há hierarquia clara de informação
+* Conteúdo não é escaneável facilmente
+
+
+4. Problemas Técnicos
+
+ Uso inválido de CSS
+
+* Função `random()` não existe no CSS padrão
+* Rotação dos cards não funciona corretamente
+
+ Estrutura simples demais
+
+* Não há JavaScript
+* Conteúdo estático
+* Nenhuma interação com o usuário
+
+
+
+ 5. Problemas de Conteúdo
+
+Falta de credibilidade
+
+* Notícias absurdas e sem sentido
+* Nenhuma fonte ou verificação
+
+ Falta de coerência
+
+* Conteúdo completamente aleatório
+* Não existe tema ou linha editorial
