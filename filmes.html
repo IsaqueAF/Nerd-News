@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NerdNews</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <button class="menu-btn" onclick="Menu()">☰ Menu</button>
+  <h1>NerdNews</h1>
+  <p>O caos geek que você merece acompanhar</p>
+</header>
+
+<div id="menu" class="menu">
+  <h3>Outras notícias</h3>
+<a href="javascript:void(0)" onclick="Menu()">✖ Fechar menu</a>
+  <a href="anime.html">🔥 Dragon Ball</a>
+  <a href="games.html">🎮 GTA VI</a>
+  <a href="index.html">🏠 Início</a>
+  <a href="outros.html">📰 Outros</a>
+</div>
+
+<!-- TOPO COM IMAGENS -->
+<section class="top-news">
+
+  <div class="card">
+    <img src="img/bolas metalicas.jpg">
+    <a href="index.html">
+      <h4>ANIME</h4>
+      <p>Steel ball run esta com um atraso brutal</p>
+    </a>
+  </div>
+
+  <div class="card">
+    <img src="img/goku.jpg">
+    <a href="anime.html">
+      <h4>ANIME</h4>
+      <p>Dragon Ball ganha remake e internet entra em colapso</p>
+    </a>
+  </div>
+
+  <div class="card">
+    <img src="img/gta.jpg">
+    <a href="games.html">
+      <h4>GAMES</h4>
+      <p>GTA VI promete ser o maior jogo da história</p>
+    </a>
+  </div>
+
+</section>
+
+<div class="container">
+
+  <main>
+    <h2>Marvel tenta se reinventar após críticas</h2>
+
+    <img src="img/marvel.png" style="width:100%; border-radius:8px;">
+
+    <p>
+    Após uma sequência de filmes criticados, a Marvel busca recuperar sua relevância.
+    Novos projetos prometem mudanças no tom e na narrativa.
+    </p>
+
+    <p>
+    Fãs aguardam ansiosos para ver se o estúdio conseguirá se reinventar.
+    </p>
+
+  </main>
+
+</div>
+
+<footer>
+  <p>&copy; 2026 NerdNews</p>
+</footer>
+
+<script>
+function Menu(){
+  const menu = document.getElementById('menu');
+  menu.classList.toggle('active');
+}
+</script>
+
+</body>
+</html>

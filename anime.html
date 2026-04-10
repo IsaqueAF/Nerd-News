@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anime - NerdNews</title>
+
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <button class="menu-btn" onclick="Menu()">☰ Menu</button>
+  <h1>NerdNews</h1>
+  <p>Notícias de Dragon Ball</p>
+</header>
+
+<div id="menu" class="menu">
+  <h3>Outras notícias</h3>
+  <button onclick="Menu()">✖ Fechar</button>
+  <a href="index.html">🏠 Início</a>
+  <a href="games.html">🎮 GTA VI</a>
+  <a href="filmes.html">🦸 Marvel</a>
+  <a href="outros.html">📰 Outros</a>
+</div>
+
+<!-- TOPO COM NOTÍCIAS DBZ -->
+<section class="top-news">
+
+  <div class="card">
+    <img src="img/gta.jpg">
+    <a href="games.html">
+      <h4>GAMES</h4>
+      <p>GTA VI promete ser o maior jogo da história</p>
+    </a>
+  </div>
+
+  <div class="card">
+    <img src="img/marvel.png">
+    <a href="filmes.html">
+      <h4>FILMES</h4>
+      <p>Marvel tenta se reinventar após fracassos recentes</p>
+    </a>
+  </div>
+
+  <div class="card">
+    <img src="img/bolas metalicas.jpg">
+    <a href="index.html">
+      <h4>ANIME</h4>
+      <p>Steel ball run esta com um atraso brutal</p>
+    </a>
+  </div>
+
+
+</section>
+
+<div class="container">
+
+  <main>
+    <h2>Dragon Ball pode ganhar novo anime em breve</h2>
+    <p><strong>Data:</strong> 31 de Março de 2026</p>
+
+    <img src="img/goku.jpg">
+
+    <p>
+      Rumores indicam que Dragon Ball pode retornar com um novo anime ainda em 2026.
+      Após o sucesso de Dragon Ball Super, a franquia continua extremamente relevante.
+    </p>
+
+    <p>
+      Fãs esperam ver novas transformações, batalhas ainda mais épicas e o retorno de personagens clássicos.
+    </p>
+
+    <p>
+      A expectativa é alta, e qualquer anúncio oficial pode quebrar a internet novamente.
+    </p>
+
+    <div class="more-news">
+      <h3>Mais sobre Dragon Ball</h3>
+      <ul>
+        <li><a href="https://olhardigital.com.br/2026/03/14/curiosidades/ultra-ego-vs-instinto-superior-vegeta-ainda-esta-atras-de-goku-em-dragon-ball-super/">
+          🔥 Vegeta pode superar Goku?</a></li>
+        <li><a href="https://www.youtube.com/watch?v=zycd2maWE3w">⚡ Nova fusão pode aparecer</a></li>
+        <li><a href="https://www.tecmundo.com.br/minha-serie/265555-dragon-ball-15-personagens-fortes-anime-atualmente.htm">
+          👊 Ranking dos personagens mais fortes</a></li>
+      </ul>
+    </div>
+
+  </main>
+
+</div>
+
+<footer>
+  <p>&copy; 2026 NerdNews</p>
+</footer>
+
+<script>
+function Menu(){
+  const menu = document.getElementById('menu');
+  menu.classList.toggle('active');
+}
+</script>
+
+</body>
+</html>

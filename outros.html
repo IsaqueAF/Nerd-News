@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NerdNews</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <button class="menu-btn" onclick="Menu()">☰ Menu</button>
+  <h1>NerdNews</h1>
+  <p>O caos geek que você merece acompanhar</p>
+</header>
+
+<div id="menu" class="menu">
+  <h3>Outras notícias</h3>
+<a href="javascript:void(0)" onclick="Menu()">✖ Fechar menu</a>
+  <a href="index.html">🏠 Início</a>
+  <a href="anime.html">🔥 Dragon Ball</a>
+  <a href="games.html">🎮 GTA VI</a>
+  <a href="filmes.html">🦸 Marvel</a>
+</div>
+
+<!-- TOPO COM IMAGENS -->
+<section class="top-news">
+
+  <div class="card">
+    <img src="img/goku.jpg">
+    <a href="anime.html">
+      <h4>ANIME</h4>
+      <p>Dragon Ball ganha remake e internet entra em colapso</p>
+    </a>
+  </div>
+
+  <div class="card">
+    <img src="img/gta.jpg">
+    <a href="games.html">
+      <h4>GAMES</h4>
+      <p>GTA VI promete ser o maior jogo da história</p>
+    </a>
+  </div>
+
+  <div class="card">
+    <img src="img/marvel.png">
+    <a href="filmes.html">
+      <h4>FILMES</h4>
+      <p>Marvel tenta se reinventar após fracassos recentes</p>
+    </a>
+  </div>
+
+</section>
+
+<div class="container">
+  <main>
+
+    <div class="news">
+      <img src="img/CGNAT.png" alt="CGNAT">
+      <div class="overlay">
+        <span class="category">TECNOLOGIA</span>
+        <h2>CGNAT impede jogadores de Minecraft de criarem servidores no Brasil</h2>
+      </div>
+    </div>
+
+    <div class="news">
+      <img src="img/homer.png" alt="homer">
+      <div class="overlay">
+        <span class="category">SÉRIES</span>
+        <h2>Homer Simpson quase explode o reator nuclear novamente</h2>
+      </div>
+    </div>
+
+    <div class="news">
+      <img src="img/makita.png" alt="makita">
+      <div class="overlay">
+        <span class="category">NOTÍCIAS</span>
+        <h2>Homer recupera sua makita após ser roubado por homem no teto</h2>
+      </div>
+    </div>
+
+    <div class="news">
+      <img src="img/molested.png" alt="Roblox">
+      <div class="overlay">
+        <span class="category">GAMES</span>
+        <h2>Roblox é molestado por lei Felca</h2>
+      </div>
+    </div>
+
+    <div class="news">
+      <img src="img/nuclear thunder.png" alt="nuclear thunder">
+      <div class="overlay">
+        <span class="category">GAMES</span>
+        <h2>War Thunder usa bombas atômicas reais para o 1° de abril e quase causa terceira guerra mundial</h2>
+      </div>
+    </div>
+
+    <div class="news">
+      <img src="img/walle.png" alt="Wall-E">
+      <div class="overlay">
+        <span class="category">FILMES</span>
+        <h2>Wall-E é considerado o melhor filme de todos os tempos por Eu Lírico</h2>
+      </div>
+    </div>
+
+  </main>
+</div>
+
+<footer>
+  <p>&copy; 2026 NerdNews</p>
+</footer>
+
+<script>
+function Menu(){
+  const menu = document.getElementById('menu');
+  menu.classList.toggle('active');
+}
+</script>
+
+</body>
+</html>
+
+
+
